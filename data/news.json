@@ -1,165 +1,397 @@
 {
   "meta": {
-    "date": "2026-12-09",
-    "generated_at": "2026-12-09 07:30:57"
+    "date": "2026-12-10",
+    "generated_at": "2026-12-10 11:08:27"
   },
   "items": [
     {
-      "title": "Nat Cancer ：浙江大学曹戟等发现，CDK12降解联合mTOR抑制通过重塑翻译组抑制结直肠癌",
-      "url": " http://news.bioon.com/article/5bec96856304.html ",
-      "date": "2026-12-09",
+      "title": "Cell Death & Differ：华中科技大学罗学来团队发现同一个赖氨酸位点，两种修饰抢位置，决定ACSL4是“开”还是“关”",
+      "url": " http://news.bioon.com/article/5685968836a2.html ",
+      "date": "2026-12-10",
+      "source": "生物谷",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "NCB：武汉大学张丽华等团队发现同样的受体，不同的染色质——细胞通讯缺的那一环终于被补上了",
+      "url": " http://news.bioon.com/article/0d0e9688359d.html ",
+      "date": "2026-12-10",
+      "source": "生物谷",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "Med：华中科技大学隗佳等合作报告现货型CAR-NK细胞治疗白血病的安全性和疗效",
+      "url": " http://news.bioon.com/article/ce15968661ed.html ",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "疾病与治疗",
       "summary": ""
     },
     {
-      "title": "华人学者一作！铁死亡再次登上《Cell》",
-      "url": " http://news.bioon.com/article/5c8c968562f5.html ",
-      "date": "2026-12-09",
+      "title": "Nat Communi：中国科学技术大学白丽等发现一个内质网膜蛋白，同时守住两套细胞器的稳态",
+      "url": " http://news.bioon.com/article/95a4968834bc.html ",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "科研前沿",
       "summary": ""
     },
     {
-      "title": "Cell Death Differ：华中科技大学袁水桥团队发现调控间质细胞发育及睾酮合成的新机制",
-      "url": " http://news.bioon.com/article/2fe7968283ff.html ",
-      "date": "2026-12-09",
-      "source": "生物谷",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "Adv Sci：西安交通大学张宝等开发姜源囊泡水凝胶，减轻小鼠脑外伤后的纤维粘连与神经炎症",
-      "url": " http://news.bioon.com/article/185f9682823d.html ",
-      "date": "2026-12-09",
+      "title": "Adv Sci：兰州大学王志平/董治龙通过不测标志物，改测气压——尿液诊断换了个物理维度",
+      "url": " http://news.bioon.com/article/591a9686604f.html ",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "综合",
       "summary": ""
     },
     {
-      "title": "Sci Adv：四川大学刘玉/陈崇/纳飞飞发现剪接抑制剂给冷肿瘤降温解冻",
-      "url": " http://news.bioon.com/article/5708968281fc.html ",
-      "date": "2026-12-09",
+      "title": "Lancet子刊：叶定伟/唐琦报告呋喹替尼＋信迪利单抗临床结果，肾癌二线的新选择",
+      "url": " http://news.bioon.com/article/296b9686590d.html ",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "疾病与治疗",
       "summary": ""
     },
     {
-      "title": "孩子肠道敏感反复不适，微生态制剂怎么选？儿童肠道调理药品解析，菌株工艺与适用情况梳理",
-      "url": " http://news.bioon.com/article/b0f796908018.html ",
-      "date": "2026-12-09",
+      "title": "Adv Sci：赵健/郑立等发现miRNA和酶两把钥匙同时拧，光照才引爆焦亡",
+      "url": " http://news.bioon.com/article/fc5e9686586e.html ",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "科研前沿",
       "summary": ""
     },
     {
-      "title": "重庆文理学院校史首篇《Science》",
-      "url": " http://news.bioon.com/article/63659682e989.html ",
-      "date": "2026-12-09",
+      "title": "Autophagy：华中科技大学刘恭平等发现不是V-ATPase坏了，是它的“组装线”断了",
+      "url": " http://news.bioon.com/article/b27d96865e86.html ",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "科研前沿",
       "summary": ""
     },
     {
-      "title": "靶向药一吃，癌细胞反而“复活”了？PNAS：科学家发现癌细胞通讯网络里的意外漏洞",
-      "url": " http://news.bioon.com/article/1bc1968e3373.html ",
-      "date": "2026-12-09",
+      "title": "Sci Adv：四川大学刘开云等破解口服纳米药的“尺寸两难”——既要钻进黏液，又要停在胃壁",
+      "url": " http://news.bioon.com/article/152b9686563e.html ",
+      "date": "2026-12-10",
+      "source": "生物谷",
+      "category": "技术突破",
+      "summary": ""
+    },
+    {
+      "title": "Nature子刊：浙江大学吕志民等团队发现一个代谢酶被磷酸化后，改行去当另一个代谢酶的老板",
+      "url": " http://news.bioon.com/article/76ed96865510.html ",
+      "date": "2026-12-10",
+      "source": "生物谷",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "JMIR：不用跑医院，微信小程序就能干预！轻度认知障碍老人12周MIND饮食，MoCA评分提升，记忆获益最明显",
+      "url": " http://news.bioon.com/article/3119969129de.html ",
+      "date": "2026-12-10",
+      "source": "生物谷",
+      "category": "综合",
+      "summary": ""
+    },
+    {
+      "title": "Adv Sci：南华大学贾赤宇等通过AI筛天然产物，第一站跑通分子胶路径",
+      "url": " http://news.bioon.com/article/c84c9685e1e0.html ",
+      "date": "2026-12-10",
+      "source": "生物谷",
+      "category": "技术突破",
+      "summary": ""
+    },
+    {
+      "title": "大脑不是免疫禁区，只是留不住 T 细胞！Cell 破解神经特权真相，一次输液实现脑内长期驻留",
+      "url": " http://news.bioon.com/article/379596899e6b.html ",
+      "date": "2026-12-10",
+      "source": "生物谷",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "脑膜瘤未必都会癫痫！哪些特征会拉高抽搐风险？临床大数据给出提示｜Neurology",
+      "url": " http://news.bioon.com/article/df4896909941.html ",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "Sci Adv：东南大学许斌团队发现中和GDF15或成冷前列腺癌突破口",
-      "url": " http://news.bioon.com/article/4c7c968245c2.html ",
-      "date": "2026-12-09",
-      "source": "生物谷",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "Nat Communi：突破锂盐治疗AD伤肾困境！李崧/谭俊团队揭示锂配位化合物兼顾抗 AD 活性与肾安全性",
-      "url": " http://news.bioon.com/article/44ce96824499.html ",
-      "date": "2026-12-09",
-      "source": "生物谷",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "Sci Adv：免疫细胞“分家”的方式，或许藏着疫苗效果好坏的另一半答案",
-      "url": " http://news.bioon.com/article/0e9096900087.html ",
-      "date": "2026-12-09",
-      "source": "生物谷",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "12月份生物医学上岗培训：PCR基因扩增检验技术、基因检测二代测序、病理实验室15189内审员、生物安全管理及样本库管理与建设",
-      "url": " http://news.bioon.com/article/ee039690e0ac.html ",
-      "date": "2026-12-09",
-      "source": "生物谷",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "Mol Cell：武汉大学胡争团队开发新型编辑工具，推动线粒体DNA从单点编辑走向大规模文库筛选",
-      "url": " http://news.bioon.com/article/a9aa968243ce.html ",
-      "date": "2026-12-09",
-      "source": "生物谷",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "为什么多数内脏信号我们察觉不到？Nature 揭秘岛叶皮层：只在不确定时才把信号送上意识",
-      "url": " http://news.bioon.com/article/2791968994a8.html ",
-      "date": "2026-12-09",
-      "source": "生物谷",
-      "category": "科研前沿",
       "summary": ""
     },
     {
       "title": "正雅齿科开展爱心献血公益活动，以实际行动践行企业社会责任",
       "url": "http://news.bioon.com/article/8585903496b9.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "综合",
       "summary": ""
     },
     {
-      "title": "迈威生物靶向 Nectin-4 ADC 9MW2821 两项 III 期试验期中分析达到主要终点",
-      "url": "http://news.bioon.com/article/e862906381d5.html",
-      "date": "2026-12-09",
-      "source": "生物谷",
-      "category": "综合",
-      "summary": ""
-    },
-    {
-      "title": "派诺生物多价多期疟疾疫苗在澳完成首例受试者给药",
-      "url": "http://news.bioon.com/article/de6c905383aa.html",
-      "date": "2026-12-09",
+      "title": "SABCS 2026丨迈威生物首次公布靶向 Nectin-4 ADC 创新药 9MW2821 用于 ADC 经治三阴性乳腺癌美国患者的临床研究结果",
+      "url": "http://news.bioon.com/article/682b905e69e8.html",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "疾病与治疗",
       "summary": ""
     },
     {
+      "title": "迈威生物靶向 Nectin-4 ADC 9MW2821 两项 III 期试验期中分析达到主要终点",
+      "url": "http://news.bioon.com/article/e862906381d5.html",
+      "date": "2026-12-10",
+      "source": "生物谷",
+      "category": "综合",
+      "summary": ""
+    },
+    {
       "title": "金水宝制药获评\"2026年度大健康影响力企业\"",
       "url": "http://news.bioon.com/article/fde39063e656.html",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物谷",
       "category": "产业与公司",
       "summary": ""
     },
     {
-      "title": "自杀不只是心理问题！Nature Genetics 超百万样本 GWAS 揭秘：遗传风险藏在皮层下脑区的突触环路里",
-      "url": "http://news.bioon.com/article/0dd7968e4024.html",
-      "date": "2026-12-09",
+      "title": "派诺生物多价多期疟疾疫苗在澳完成首例受试者给药",
+      "url": "http://news.bioon.com/article/de6c905383aa.html",
+      "date": "2026-12-10",
       "source": "生物谷",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "双佐剂脂质纳米颗粒疫苗：为前列腺癌免疫治疗补上\"Th1短板\"",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/2026128162542606.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "综述：癌症相关成纤维细胞状态调控肿瘤免疫抑制的时空信号—代谢—力学机制及靶向策略",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000557018.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "综述：癌症糖生物学与免疫逃逸机制：糖工程策略及精准免疫治疗转化框架综述",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000556853.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "肺癌研究最新进展 | 本周精选",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/2026128154749821.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "结直肠癌肝转移瘤周免疫-基质生态位与辅助治疗分层结局：空间蛋白组学及SpMap衍生免疫-基质比研究",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000418739.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "Nature十大年度人物：这位肿瘤学家开发了一种治疗无法治愈胰腺癌的方法",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208084725504.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "Cell：双管齐下，从硒蛋白入手对抗癌症",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261205032740588.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "多发性骨髓瘤中“浆细胞身份逃逸”与抗BCMA T细胞重定向治疗原发耐药相关",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000915836.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "重复序列内含子表达连接R-loop与肌萎缩侧索硬化（ALS）疾病进展",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209001027936.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "新型LYN/BTK双靶点抑制剂birelentinib治疗复发或难治性CLL/SLL的Ⅰ/Ⅱ期临床研究",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209001222896.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "Nature Genetics：到50岁时，血液干细胞中一半的线粒体基因组可能携带突变",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261205084957606.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "Nav1.8 + 伤害感受器来源CGRP经巨噬细胞–成纤维细胞中继限制肺癌三级淋巴结构形成",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209024707704.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "我已完整读取论文全文（引言、材料与方法、各结果小节、讨论与结论）。以下按您的4个问题依次作答。\n中文标题\n嗜纤维素细菌Cytophaga hutchinsonii糖苷水解酶家族8（GH8）酶的生化与遗传学研究：以半纤维素酶而非纤维素酶身份协助结晶纤维素降解",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000858808.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "优化的 RNA 转剪接 AAV 系统 (tsAAV-OptiPE) 突破包装限制实现杜氏肌营养不良症体内基因组编辑",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000624258.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "人类丘脑通过低维情境编码选择性表征并更新动态环境中的任务情境",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209083345148.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "综合",
+      "summary": ""
+    },
+    {
+      "title": "Atg1介导磷酸化激活桥样脂质转移蛋白Atg2：自噬体生成中膜接触位点与脂质流的调控",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209050951909.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "癌症确诊后的全基因组遗传检测",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000758238.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "RVG29工程化类器官来源细胞外囊泡通过抑制PAN凋亡改善放射性脑损伤的机制研究",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000950157.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "中国标题：LNA修饰反义寡核苷酸NMT.001靶向抑制miR-134实现局灶性耐药癫痫疾病修饰的临床前开发研究",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000622528.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "FUNDC2靶向VDAC1感知线粒体胆固醇丰度并调控肝细胞胆固醇代谢",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000551754.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "未折叠蛋白驱动 m6A 依赖性旁斑塌缩，以促进 RNA 输出",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209083205221.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "人工智能驱动的 CRISPR 诊断重编程",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000140280.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "综述：尿路上皮癌中赖氨酸代谢介导的表观遗传与免疫调控机制",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208222022896.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "生物分子凝聚物通过富集钙离子来实现对钙信号传导的隔离和调控",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209083202030.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "综合",
+      "summary": ""
+    },
+    {
+      "title": "食物线索感知对摄食行为与膳食偏好形成的allostatic调节：前脑岛作为内感受-外感受感觉整合节点的分布式皮层网络机制",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209084359999.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "端粒条形码：遗传而来的端粒变异序列如何决定特定等位基因的端粒长度",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209084643439.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "综述：小胶质细胞膜动态微环境的生物学功能及其在疾病诊疗与脑靶向仿生递送中的应用",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000234818.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "综合",
+      "summary": ""
+    },
+    {
+      "title": "MuSpec多尺度空间生态位编码器解析结核病肉芽肿：分离度—稳健性权衡与宿主靶向药物再定位",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000305527.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "基于单细胞测序的豹纹珊瑚石斑鱼雌性卵巢细胞图谱与发育轨迹解析",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261209000124592.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
       "category": "科研前沿",
       "summary": ""
     },
     {
       "title": "靶向内毛细胞的AAV-WM04-hOTOF低剂量小体积耳蜗内注射治疗DFNB9先天性耳聋的单臂剂量递增临床试验",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208001038934.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "疾病与治疗",
       "summary": ""
@@ -167,7 +399,7 @@
     {
       "title": "单细胞研究最新进展 | 本周精选",
       "url": "https://www.ebiotrade.com/newsf/2026-12/2026127163807809.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "科研前沿",
       "summary": ""
@@ -175,23 +407,7 @@
     {
       "title": "RFDpoly：面向RNA与蛋白–核酸复合物从头设计的通用生物聚合物扩散生成框架",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208001056465.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "罕见变异分析识别冠状动脉疾病易感基因并提示HEATR5A与IFIH1作为治疗靶点",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208000939418.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "基于荧光激活定向进化的高催化效率m 6 A擦除器FTO-818及其位点特异性表观转录组编辑应用",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208001057475.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "科研前沿",
       "summary": ""
@@ -199,7 +415,23 @@
     {
       "title": "基于NA-MPNN的核酸序列设计与蛋白质-DNA特异性预测",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208001057082.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "科研前沿",
+      "summary": ""
+    },
+    {
+      "title": "罕见变异分析识别冠状动脉疾病易感基因并提示HEATR5A与IFIH1作为治疗靶点",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208000939418.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "基于荧光激活定向进化的高催化效率m 6 A擦除器FTO-818及其位点特异性表观转录组编辑应用",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208001057475.htm",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "科研前沿",
       "summary": ""
@@ -207,7 +439,7 @@
     {
       "title": "人诱导多能干细胞来源脑周细胞（iPSC-PCs）的分子特征与功能特性：与原发性人脑周细胞高度一致的蛋白组/磷酸化蛋白组及血脑屏障修复与Aβ/tau清除潜能",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208032334275.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "科研前沿",
       "summary": ""
@@ -215,63 +447,23 @@
     {
       "title": "诱导CAG重复收缩的slipped-DNA结合小分子NA在亨廷顿病小鼠模型中实现疾病修饰",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208042247658.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "综合",
       "summary": ""
     },
     {
-      "title": "呼吸道病毒疫苗的现状、挑战与未来展望：从结构导向抗原设计到人工智能驱动的广谱疫苗研发",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208042137669.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
       "title": "DnaK/CpG-ODN双佐剂脂质纳米颗粒疫苗经TLR4/TLR9协同激活诱导前列腺癌Th1主导的强效抗肿瘤免疫",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208032421211.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "疾病与治疗",
       "summary": ""
     },
     {
-      "title": "Nature：五分之一的癌症患者可能有同样隐藏的弱点",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207083541006.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "超越催化可成药性：肿瘤染色质偶联DNA修复靶向的功能分类与三层生物标志物框架",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208032620251.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "Nature Cancer：癌细胞共享基本的DNA构建块以保持分裂",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261204085345461.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "NF1缺失通过非RAS依赖性微管损伤修复增强抗体–药物偶联物（ADC）DM1载荷敏感性并预测T-DM1疗效。",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208000736343.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "肺癌异质性、免疫逃逸与治疗脆弱性：NSCLC与SCLC的机制比较及病灶水平转化框架",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207202541394.htm",
-      "date": "2026-12-09",
+      "title": "呼吸道病毒疫苗的现状、挑战与未来展望：从结构导向抗原设计到人工智能驱动的广谱疫苗研发",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208042137669.htm",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "疾病与治疗",
       "summary": ""
@@ -279,7 +471,47 @@
     {
       "title": "非洲猪瘟病毒解旋酶-引物酶pC962R在多种核苷酸条件下的DNA结合结构特征及寡聚体组装过程",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208084813632.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "Nature：五分之一的癌症患者可能有同样隐藏的弱点",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207083541006.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "超越催化可成药性：肿瘤染色质偶联DNA修复靶向的功能分类与三层生物标志物框架",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208032620251.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "NF1缺失通过非RAS依赖性微管损伤修复增强抗体–药物偶联物（ADC）DM1载荷敏感性并预测T-DM1疗效。",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208000736343.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "Nature Cancer：癌细胞共享基本的DNA构建块以保持分裂",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261204085345461.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
+      "summary": ""
+    },
+    {
+      "title": "甲状腺–肝脏共享遗传学联合肝脏三碘甲状腺原氨酸（T3）转录组学优先筛选脂肪性肝病中甲状腺激素受体β（THRB）敏感候选基因并揭示氧化还原相关转录响应",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208083216466.htm",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "疾病与治疗",
       "summary": ""
@@ -287,273 +519,41 @@
     {
       "title": "骨源性激素OCN经GPR158–SIRT1轴促进H3k9去乙酰化并重新激活海马自噬表观遗传程序以维持衰老期认知韧性",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208000134246.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "综合",
+      "summary": ""
+    },
+    {
+      "title": "基于原文摘要及正文可核实内容，按评审解读方式作答。\nPepRNA-DB：跨11类核酸 cargoes 的实验分辨型肽介导核酸递送数据库与四维递送结局标注",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207203822686.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "综合",
+      "summary": ""
+    },
+    {
+      "title": "肺癌异质性、免疫逃逸与治疗脆弱性：NSCLC与SCLC的机制比较及病灶水平转化框架",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207202541394.htm",
+      "date": "2026-12-10",
+      "source": "生物通",
+      "category": "疾病与治疗",
       "summary": ""
     },
     {
       "title": "衰老相关分泌表型（SASP）的代谢—表观遗传调控与治疗选择性：从应激信号、染色质重塑到免疫清除权衡",
       "url": "https://www.ebiotrade.com/newsf/2026-12/20261208083313866.htm",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "疾病与治疗",
       "summary": ""
     },
     {
-      "title": "综述：植物CRISPR基因编辑领域的全球研究趋势与新兴前沿：文献计量分析（2015—2025年）",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208001159517.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "Neuron：Hv1-STING轴是胶质母细胞瘤的潜在治疗靶点",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261205002754942.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "S-腺苷甲硫氨酸（SAM）：成瘾中表观遗传可塑性的代谢门控因子——一碳代谢与神经元功能整合的概念框架",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208083602901.htm",
-      "date": "2026-12-09",
+      "title": "阿拉伯糖醇（Ara）体外暴露可驱动 THP-1 单核/巨噬细胞向选择性促炎表型偏移、上调 HIF-1α、增加晚期凋亡但降低单核–内皮黏附，且以 STAT3S727 磷酸化升高最显著。以下按您的四段式要求作答。\n中文标题：阿拉伯糖醇通过 HIF-1α/STAT3S727 信号重编程单核–巨噬细胞炎症表型并抑制单核–内皮黏附",
+      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208083315174.htm",
+      "date": "2026-12-10",
       "source": "生物通",
       "category": "综合",
-      "summary": ""
-    },
-    {
-      "title": "甲状腺–肝脏共享遗传学联合肝脏三碘甲状腺原氨酸（T3）转录组学优先筛选脂肪性肝病中甲状腺激素受体β（THRB）敏感候选基因并揭示氧化还原相关转录响应",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208083216466.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "脂肪来源间充质干细胞（ADMSC）输注改变糖尿病肾病I期临床试验循环microRNA特征：与细胞周期、自噬及细胞衰老通路相关",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207210727408.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "KRAS突变异质性塑造胰腺导管腺癌（PDAC）表观基因组景观：G12D/G12V/G12R信号分歧及基因型导向治疗",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207210930443.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "CRISPR-PTM与CRISPR-VEIS揭示WEE1激酶对CDK1-Y15/Y19的双位点协同调控",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208042329555.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "扩大的血管周围间隙与儿童多发性硬化症中的局灶性脑炎症相关",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208000336101.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "综合",
-      "summary": ""
-    },
-    {
-      "title": "急诊科场景下表观遗传衰老生物标志物与急性疾病关联的范围综述",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261208083602655.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "综合",
-      "summary": ""
-    },
-    {
-      "title": "光束下的安全边界：大学科研人员与临床人员的激光风险感知、规范认知与个人防护装备（PPE）依从性先导横断面研究",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000235534.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "卢比替丁单药或联合伊立替康与研究者选择方案（托泊替康或伊立替康）治疗复发性小细胞肺癌的比较",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000415628.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "非小细胞肺癌（NSCLC）靶向治疗二十年：从EGFR突变发现到广谱可操作基因组变异精准治疗的演进",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000416075.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "H3K9me3调控上皮性卵巢癌铂类耐药及联合靶向治疗机制研究",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261206211114855.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "咖啡酸-酰基硫脲杂合分子作为NLRP3炎症小体抑制剂用于炎症性肠病治疗的设计、合成与生物学评价",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207083500023.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "CD163 基因编辑猪与 PRRSV 抗性：个体保护证据与群体层面证据缺口",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207082900727.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "耦合约化Maxwell–Bloch系统中非线性波传播的ϕ 6 -模型解析与Levenberg–Marquardt人工神经网络重建研究",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000144991.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "RETREG1/FAM134B介导的内质网自噬：浆细胞抗体质量控制与长期体液免疫的关键保障",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207082816621.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "免疫介导的炎症性疾病：从致病机制到精准免疫治疗与免疫重建",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261206200721029.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "α-变形菌中退化多糖转运蛋白TssX的进化性征用替代VI型分泌系统（T6SS）核心组分TssJ",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207024214093.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "科研前沿",
-      "summary": ""
-    },
-    {
-      "title": "缅怀美国哺乳动物学领域杰出学者Troy L. Best（1945—2025）：半世纪野外生物学先驱、导师与保护倡导者的学术生涯与贡献",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207083518003.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "综合",
-      "summary": ""
-    },
-    {
-      "title": "PRMT2 通过 VAV1 相关模块调控粘附诱导细胞骨架信号传导促进急性髓系白血病骨髓定植",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261206195015025.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "光遗传学演进前后神经科学研究范式的转变：从毫秒级细胞类型特异性操控到神经环路因果解析与临床转化",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261206201824395.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "肝脏免疫学：机制、生物学、疾病与治疗机遇",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261206200714084.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "ALK重排非小细胞肺癌（NSCLC）一线Brigatinib治疗中液体活检非侵入性预后生物标志物研究：ctDNA与血小板参数的整合价值",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000244270.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "身体与大脑之间的沟通失调可能是代谢性疾病的潜在诱因",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207082819915.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "综合",
-      "summary": ""
-    },
-    {
-      "title": "综述：套细胞淋巴瘤的多维分子病理机制与可利用治疗脆弱性",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000609652.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "TROY通过促进CK1ε/δ介导的LRP6磷酸化激活Wnt/β-catenin信号并驱动结直肠癌进展",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261206195013396.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "缺氧相关LAMC2 + 恶性状态与HNSCC间质及免疫微环境和不良预后相关：BARX1作为候选调控因子的鉴定",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000108083.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "综合",
-      "summary": ""
-    },
-    {
-      "title": "TAT介导的位点特异性磷酸化AKT1 T308 蛋白递送破坏上皮性卵巢癌球体形成",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207083312299.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "髓系细胞质子通道Hv1通过STING调控胶质瘤中的神经免疫信号传导",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207082834330.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "综合",
-      "summary": ""
-    },
-    {
-      "title": "uMethyUC：基于3.5 mL尿液DNA双基因甲基化的快速无创尿路上皮癌诊断检测——一项多中心前瞻性双盲临床验证",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000301497.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "疾病与治疗",
-      "summary": ""
-    },
-    {
-      "title": "剪接体小核RNA（snRNA）相关神经发育障碍的遗传架构扩展与表型精细刻画：新致病基因贡献、双等位/双基因机制及RNU4-2结构域特异性DNA甲基化签名",
-      "url": "https://www.ebiotrade.com/newsf/2026-12/20261207000308223.htm",
-      "date": "2026-12-09",
-      "source": "生物通",
-      "category": "科研前沿",
       "summary": ""
     }
   ]
